@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ==========================================
+# RRIE - Security and Deployment Controls
+# ==========================================
+
+# Credentials and authentication
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+credentials.json
+service_account.json
+*.pem
+*.key
+
+# Database connection configuration
+database_config.json
+connection_config.json
+
+# Jupyter and Colab temporary files
+.ipynb_checkpoints/
+
+# Generated source datasets
+/datasets/financial_accounts.csv
+/datasets/historical_recovery.csv
+
+# Large intermediate operational datasets
+scored_accounts.csv
+costed_accounts.csv
+viable_accounts.csv
+allocated_accounts.csv
+
+# Local development and temporary files
+*.log
+*.tmp
+*.bak
