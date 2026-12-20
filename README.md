@@ -1,105 +1,144 @@
-# revenue-recovery-intelligence-engine
-An end-to-end financial data science platform leveraging predictive analytics, machine learning, and decision intelligence to optimize revenue recovery and operational resource allocation.
-
 # Revenue Recovery Intelligence Engine (RRIE)
 
-### Financial Data Science | Predictive Analytics
-### & Decision Intelligence
+### Predictive Analytics & Financial Decision Intelligence
 
-**Author:** DeAndre Carter
-
-**Education:**
-- BBA, Banking and Financial Institutions
-- MBA, Data Analytics (In Progress)
-
-**Project Status:** In Development
+**Developed by DeAndre Carter**  
+MBA Candidate — Data Analytics | The University of Texas at Tyler  
+BBA — Banking & Financial Institutions
 
 ---
 
 ## Executive Summary
 
-The Revenue Recovery Intelligence Engine is an
-end-to-end financial data science project designed
-to optimize revenue recovery through predictive
-analytics, machine learning, and intelligent
-resource allocation.
+The Revenue Recovery Intelligence Engine (RRIE) is an end-to-end financial data science project designed to improve revenue recovery decisions under operational and workforce constraints.
+
+The engine integrates data engineering, statistical analysis, predictive machine learning, financial optimization, and business intelligence into a unified analytical framework.
+
+Rather than relying exclusively on traditional first-in, first-out (FIFO) account processing, RRIE evaluates recovery probability, financial opportunity, operational costs, and analyst capacity to support financially informed account prioritization.
+
+## Simulated Financial Results
+
+| Performance Indicator | Result |
+|---|---:|
+| Synthetic financial accounts | 250,000 |
+| Historical recovery observations | 236,602 |
+| PostgreSQL records | 723,229 |
+| Expected net recovery under optimized allocation | $54.00 million |
+| Expected recovery uplift over FIFO | 406% |
+| Workforce capacity utilization | 95.95% |
+| Accounts allocated | 8,328 |
+| Business intelligence dashboards exported | 5 |
+
+**All financial results are derived from synthetic data and simulated operational scenarios. These figures do not represent realized client revenue or validated commercial performance.**
 
 ## Business Problem
 
-Organizations manage substantial volumes of
-outstanding financial accounts while operating
-under limited staffing, time, and financial
-resources.
+Financial institutions and revenue recovery organizations frequently manage portfolios containing more accounts than their available workforce can process.
 
-Traditional account prioritization strategies
-may overlook valuable recovery opportunities.
+Traditional processing strategies may fail to account for differences in recovery probability, outstanding balances, operational expenses, documentation quality, and recovery deadlines.
 
-This project investigates whether machine learning
-and financial optimization can improve recovery
-decisions compared to traditional business rules.
+RRIE addresses the following central question:
 
-## Research Questions
+**How can an organization allocate limited analytical resources toward financial accounts with the greatest expected net recovery value?**
 
-1. Which financial accounts are most likely
-   to be recovered?
-2. What factors influence successful recovery?
-3. How much revenue can an organization expect
-   to recover?
-4. How should limited operational resources
-   be allocated?
-5. Can predictive models outperform traditional
-   business rules?
+## System Architecture
 
-## Project Objectives
+```mermaid
+flowchart TD
+    A[Synthetic Financial Data] --> B[MongoDB Atlas]
+    B --> C[Python ETL Pipeline]
+    C --> D[Neon PostgreSQL]
+    D --> E[Statistical Analysis]
+    E --> F[Predictive Machine Learning]
+    F --> G[Financial Decision Intelligence]
+    G --> H[Capacity-Constrained Optimization]
+    H --> I[Business Intelligence and Reporting]
+```
 
-- Generate 250,000 synthetic financial records.
-- Design a relational PostgreSQL database.
-- Establish a MongoDB data storage environment.
-- Develop an automated ETL pipeline.
-- Perform exploratory and statistical analysis.
-- Develop predictive machine learning models.
-- Optimize financial resource allocation.
-- Conduct historical backtesting.
-- Develop executive intelligence dashboards.
-- Document model performance and limitations.
+## Technical Stack
 
-## Technology Stack
+| Technology | Application |
+|---|---|
+| Python | Analytical development and automation |
+| SQL | Relational querying and validation |
+| PostgreSQL / Neon | Structured financial data storage |
+| MongoDB Atlas | Raw data storage |
+| Google Colab | Computational development environment |
+| Pandas and NumPy | Data transformation and numerical analysis |
+| SciPy | Statistical hypothesis testing |
+| Scikit-learn | Predictive machine learning |
+| Matplotlib | Analytical visualization |
+| Google Drive | Artifact storage |
+| GitHub | Portfolio publication and documentation |
 
-- Python
-- PostgreSQL (Neon)
-- MongoDB
-- SQL
-- pandas
-- NumPy
-- scikit-learn
-- XGBoost
-- Power BI
-- Streamlit
-- GitHub
+## Project Methodology
 
-## Data Science Methodology
+### Phase 1 — Project Initialization
 
-1. Business Understanding
-2. Data Understanding
-3. Data Preparation
-4. Predictive Modeling
-5. Model Evaluation
-6. Decision Optimization
-7. Deployment and Monitoring
+Defined the business problem, project scope, analytical objectives, and technical architecture.
 
-## Data Privacy
+### Phase 2 — Database Architecture
 
-All financial records used in this project
-will be synthetically generated.
+Designed a relational financial database incorporating clients, analysts, financial accounts, recovery attempts, and recovery outcomes.
 
-No confidential employer, customer, patient,
-or personally identifiable information
-will be used.
+Implemented primary keys, foreign keys, uniqueness constraints, and data integrity controls.
 
-## Project Status
+### Phase 3 — Synthetic Data Generation
 
-Phase 01: Infrastructure and Architecture
+Generated 250,000 fictional financial accounts across five industries:
 
-## License
+- Banking
+- Mortgage
+- Healthcare
+- Insurance
+- Real Estate
 
-MIT License
+### Phase 4 — Historical Recovery Simulation
+
+Generated historical recovery observations incorporating financial balances, recovery outcomes, operational costs, documentation quality, and analyst performance.
+
+### Phase 5 — Data Engineering and Integration
+
+Implemented cross-platform data integration between MongoDB Atlas and Neon PostgreSQL.
+
+Engineering practices included:
+
+- Extract, transform, and load pipelines
+- Idempotent database operations
+- Duplicate prevention
+- Referential integrity validation
+- Source-to-target reconciliation
+- Transaction management
+- Credential management
+
+### Phase 6 — Advanced Statistical Analysis
+
+Performed descriptive statistics, segmentation, correlation analysis, hypothesis testing, feature engineering, and chronological dataset partitioning.
+
+### Phase 7 — Predictive Machine Learning
+
+Developed predictive models to estimate financial recovery outcomes.
+
+The modeling workflow incorporated temporal validation, leakage prevention, comparative model evaluation, and model selection.
+
+Tuned logistic regression was selected for recovery probability classification.
+
+### Phase 8 — Decision Intelligence and Optimization
+
+Translated predictive outputs into financially informed account prioritization.
+
+Evaluated expected recovery value, operational expenses, analyst capacity, and alternative allocation strategies against a traditional FIFO baseline.
+
+### Phase 9 — Business Intelligence and Reporting
+
+Developed executive-level analytical reporting and visualizations covering financial performance, portfolio prioritization, operational efficiency, and workforce utilization.
+
+### Phase 10 — Portfolio Deployment
+
+Prepared public-facing analytical notebooks through output sanitization, credential screening, source preservation, documentation enhancement, and structural validation.
+
+## Analytical Notebooks
+
+| Notebook | Purpose |
+|---|---|
+| [RRIE_
