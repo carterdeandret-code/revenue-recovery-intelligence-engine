@@ -229,6 +229,9 @@ __marimo__/
 .env
 .env.*
 !.env.example
+/.venv/
+/outputs/
+/benchmarks/results/
 secrets/
 credentials/
 credentials.json

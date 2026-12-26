@@ -1,0 +1,20 @@
+company:
+  name: "Example Community Health"
+  short_name: "ECH"
+  industry: "Healthcare"
+  tagline: "Health Revenue Intelligence"
+branding:
+  primary_color: "#355C7D"
+  secondary_color: "#6C5B7B"
+  accent_color: "#F8B400"
+  dashboard_theme: "light"
+terminology:
+  account: "Patient Account"
+  analyst: "Resolution Specialist"
+  claim: "Outstanding Claim"
+  recovery: "Collections Recovery"
+  client: "Patient Organization"
+  department: "Revenue Cycle"
+reporting:
+  title: "ECH Revenue Cycle Intelligence Report"
+  output_directory: "outputs/example-healthcare"

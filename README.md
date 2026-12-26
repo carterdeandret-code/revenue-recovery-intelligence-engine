@@ -1,144 +1,115 @@
 # Revenue Recovery Intelligence Engine (RRIE)
 
-### Predictive Analytics & Financial Decision Intelligence
+**Predictive Analytics and Financial Decision Intelligence**
 
-**Developed by DeAndre Carter**  
-MBA Candidate — Data Analytics | The University of Texas at Tyler  
-BBA — Banking & Financial Institutions
+Developed by DeAndre Carter. AI-assisted development, with human-directed
+implementation, troubleshooting, validation, and publication.
 
----
+RRIE is an analytical framework that combines synthetic financial data,
+statistical analysis, predictive machine learning, capacity-constrained
+account allocation, and executive dashboards. It is not a claim of realized
+business performance. All financial results and organizations are synthetic
+unless explicitly replaced by an authorized real-data integration.
 
-## Executive Summary
-
-The Revenue Recovery Intelligence Engine (RRIE) is an end-to-end financial data science project designed to improve revenue recovery decisions under operational and workforce constraints.
-
-The engine integrates data engineering, statistical analysis, predictive machine learning, financial optimization, and business intelligence into a unified analytical framework.
-
-Rather than relying exclusively on traditional first-in, first-out (FIFO) account processing, RRIE evaluates recovery probability, financial opportunity, operational costs, and analyst capacity to support financially informed account prioritization.
-
-## Simulated Financial Results
-
-| Performance Indicator | Result |
-|---|---:|
-| Synthetic financial accounts | 250,000 |
-| Historical recovery observations | 236,602 |
-| PostgreSQL records | 723,229 |
-| Expected net recovery under optimized allocation | $54.00 million |
-| Expected recovery uplift over FIFO | 406% |
-| Workforce capacity utilization | 95.95% |
-| Accounts allocated | 8,328 |
-| Business intelligence dashboards exported | 5 |
-
-**All financial results are derived from synthetic data and simulated operational scenarios. These figures do not represent realized client revenue or validated commercial performance.**
-
-## Business Problem
-
-Financial institutions and revenue recovery organizations frequently manage portfolios containing more accounts than their available workforce can process.
-
-Traditional processing strategies may fail to account for differences in recovery probability, outstanding balances, operational expenses, documentation quality, and recovery deadlines.
-
-RRIE addresses the following central question:
-
-**How can an organization allocate limited analytical resources toward financial accounts with the greatest expected net recovery value?**
-
-## System Architecture
-
-```mermaid
-flowchart TD
-    A[Synthetic Financial Data] --> B[MongoDB Atlas]
-    B --> C[Python ETL Pipeline]
-    C --> D[Neon PostgreSQL]
-    D --> E[Statistical Analysis]
-    E --> F[Predictive Machine Learning]
-    F --> G[Financial Decision Intelligence]
-    G --> H[Capacity-Constrained Optimization]
-    H --> I[Business Intelligence and Reporting]
-```
-
-## Technical Stack
-
-| Technology | Application |
-|---|---|
-| Python | Analytical development and automation |
-| SQL | Relational querying and validation |
-| PostgreSQL / Neon | Structured financial data storage |
-| MongoDB Atlas | Raw data storage |
-| Google Colab | Computational development environment |
-| Pandas and NumPy | Data transformation and numerical analysis |
-| SciPy | Statistical hypothesis testing |
-| Scikit-learn | Predictive machine learning |
-| Matplotlib | Analytical visualization |
-| Google Drive | Artifact storage |
-| GitHub | Portfolio publication and documentation |
-
-## Project Methodology
-
-### Phase 1 — Project Initialization
-
-Defined the business problem, project scope, analytical objectives, and technical architecture.
-
-### Phase 2 — Database Architecture
-
-Designed a relational financial database incorporating clients, analysts, financial accounts, recovery attempts, and recovery outcomes.
-
-Implemented primary keys, foreign keys, uniqueness constraints, and data integrity controls.
-
-### Phase 3 — Synthetic Data Generation
-
-Generated 250,000 fictional financial accounts across five industries:
-
-- Banking
-- Mortgage
-- Healthcare
-- Insurance
-- Real Estate
-
-### Phase 4 — Historical Recovery Simulation
-
-Generated historical recovery observations incorporating financial balances, recovery outcomes, operational costs, documentation quality, and analyst performance.
-
-### Phase 5 — Data Engineering and Integration
-
-Implemented cross-platform data integration between MongoDB Atlas and Neon PostgreSQL.
-
-Engineering practices included:
-
-- Extract, transform, and load pipelines
-- Idempotent database operations
-- Duplicate prevention
-- Referential integrity validation
-- Source-to-target reconciliation
-- Transaction management
-- Credential management
-
-### Phase 6 — Advanced Statistical Analysis
-
-Performed descriptive statistics, segmentation, correlation analysis, hypothesis testing, feature engineering, and chronological dataset partitioning.
-
-### Phase 7 — Predictive Machine Learning
-
-Developed predictive models to estimate financial recovery outcomes.
-
-The modeling workflow incorporated temporal validation, leakage prevention, comparative model evaluation, and model selection.
-
-Tuned logistic regression was selected for recovery probability classification.
-
-### Phase 8 — Decision Intelligence and Optimization
-
-Translated predictive outputs into financially informed account prioritization.
-
-Evaluated expected recovery value, operational expenses, analyst capacity, and alternative allocation strategies against a traditional FIFO baseline.
-
-### Phase 9 — Business Intelligence and Reporting
-
-Developed executive-level analytical reporting and visualizations covering financial performance, portfolio prioritization, operational efficiency, and workforce utilization.
-
-### Phase 10 — Portfolio Deployment
-
-Prepared public-facing analytical notebooks through output sanitization, credential screening, source preservation, documentation enhancement, and structural validation.
-
-## Analytical Notebooks
+## Public analytical assets
 
 | Notebook | Purpose |
 |---|---|
-| [RRIE_
+| [Synthetic data generation](notebooks/RRIE_01_Synthetic_Data_Generation.ipynb) | Reproducible synthetic populations |
+| [Data engineering](notebooks/RRIE_02_Data_Engineering_Integration.ipynb) | MongoDB/PostgreSQL integration |
+| [Statistics and ML](notebooks/RRIE_03_Statistical_Analysis_and_Machine_Learning.ipynb) | Temporal ML and validation |
+| [Decision intelligence](notebooks/RRIE_04_Decision_Intelligence_and_Optimization.ipynb) | Allocation and strategy benchmarks |
+| [Business intelligence](notebooks/RRIE_05_Business_Intelligence_and_Reporting.ipynb) | Executive dashboards |
+
+The five original dashboard files remain directly accessible in `dashboards/`.
+The pipeline also creates isolated branded copies beneath `outputs/`.
+
+## Quick start
+
+Python 3.11 or 3.12 is supported. Use a virtual environment.
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -e ".[test]"
+pytest tests/ -v
+python run_pipeline.py --profile fixture --company-config config/companies/example_financial.yaml
+python run_pipeline.py --profile fixture --company-config config/companies/example_healthcare.yaml
+```
+
+Demo and development examples:
+
+```bash
+python run_pipeline.py --profile demo --company-config config/companies/example_financial.yaml
+python run_pipeline.py --profile development --company-config config/companies/example_healthcare.yaml
+```
+
+The full profile targets approximately 2.25 million records. Notebook execution
+is optional because the original notebooks require hosted database credentials:
+
+```bash
+python run_pipeline.py --profile demo --execute-notebooks
+```
+
+Do not enable notebook execution in CI unless all required credentials and
+services are explicitly configured.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[Profiles and company YAML] --> B[Deterministic fixture/data generator]
+  B --> C[Validation and allocation module]
+  C --> D[Branded dashboard copies]
+  C --> E[Execution and artifact manifest]
+  F[Existing notebooks] -. optional execution .-> E
+  G[MongoDB/PostgreSQL] -. cloud/local integration .-> F
+```
+
+Core package modules are under `src/rrie/`. Existing analytical notebooks remain
+the published reference implementation and public education assets.
+
+## Company customization
+
+Two fictional profiles demonstrate different industries and terminology:
+
+- `config/companies/example_financial.yaml`
+- `config/companies/example_healthcare.yaml`
+
+Branding utilities copy all five dashboards and apply company names and theme
+colors. Branding-only changes do not alter allocation inputs or model fixtures.
+Business-rule changes are traceable through the configuration fingerprint.
+
+## Local services
+
+```bash
+docker compose up -d
+```
+
+This host may not support Docker Compose if the plugin is absent. The reference
+versions are PostgreSQL 16.6 and MongoDB 7.0.16. Standard fixture tests do not
+need these services.
+
+## Validation and benchmark
+
+```bash
+pytest tests/ -v
+python benchmarks/benchmark_allocator.py --repetitions 10 --accounts 1000 --analysts 25
+```
+
+The benchmark is allocation-only. It is not an end-to-end performance result and
+does not claim the 100x target is achieved.
+
+See `IMPLEMENTATION_REPORT.md`, `PLAN.md`, `docs/REPRODUCIBILITY.md`,
+`docs/DATA_DICTIONARY.md`, and `docs/SECURITY.md`.
+
+## Synthetic data and known limitations
+
+The fixture is deterministic and includes equal-cost analysts, deadlines,
+inactive accounts, exhausted capacity, missing specialists, and zero-valued
+edge cases. The original notebooks have hosted database dependencies and cannot
+be independently executed from this repository alone until credentials and
+services are supplied.
+
+No real company endorsement, realized revenue, or production-readiness claim is
+made.
