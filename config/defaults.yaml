@@ -1,0 +1,49 @@
+company:
+  name: "Revenue Recovery Intelligence Engine"
+  short_name: "RRIE"
+  industry: "Financial Services"
+  tagline: "Intelligent Revenue Recovery"
+  logo_path: ""
+  website: ""
+  currency: "USD"
+  locale: "en-US"
+  timezone: "America/Chicago"
+branding:
+  primary_color: "#17365D"
+  secondary_color: "#4472C4"
+  accent_color: "#16A34A"
+  background_color: "#FFFFFF"
+  text_color: "#1F2937"
+  font_family: "Arial"
+  dashboard_theme: "light"
+  show_company_logo: false
+  show_rrie_attribution: true
+terminology:
+  account: "Account"
+  analyst: "Recovery Analyst"
+  claim: "Recovery Claim"
+  recovery: "Revenue Recovery"
+  client: "Client"
+  department: "Recovery Operations"
+data:
+  mode: "synthetic"
+  seed: 42
+  profile: "demo"
+  record_count: 10000
+  reference_date: "2026-01-01"
+business_rules:
+  analyst_capacity_minutes: 480
+  analyst_capacity_accounts: 8
+  working_days_per_week: 5
+  minimum_net_recovery: 0
+  enforce_specialization: true
+  enforce_deadlines: true
+reporting:
+  title: "Revenue Recovery Intelligence Report"
+  output_directory: "outputs/default"
+  show_executive_summary: true
+  show_financial_metrics: true
+  show_model_validation: true
+  show_allocation_results: true
+  show_performance_metrics: true
+  synthetic_data_disclaimer: true

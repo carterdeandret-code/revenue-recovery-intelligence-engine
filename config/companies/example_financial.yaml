@@ -1,0 +1,18 @@
+company:
+  name: "Example Financial Services"
+  short_name: "EFS"
+  industry: "Financial Services"
+  tagline: "Intelligent Revenue Recovery"
+branding:
+  primary_color: "#17365D"
+  secondary_color: "#4472C4"
+  accent_color: "#16A34A"
+  dashboard_theme: "light"
+terminology:
+  account: "Account"
+  analyst: "Recovery Analyst"
+  recovery: "Revenue Recovery"
+  department: "Recovery Operations"
+reporting:
+  title: "EFS Revenue Recovery Intelligence Report"
+  output_directory: "outputs/example-financial"
